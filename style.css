@@ -1,9 +1,11 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{color:#fff;min-height:100vh}
+html,body{overflow-x:hidden;overflow-y:auto;height:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+body{color:#fff;min-height:100vh;position:relative}
 body::before{content:"";position:fixed;top:0;left:0;width:100vw;height:100lvh;background:url('bg.jpg') center center/cover no-repeat;z-index:-2;transform:translate3d(0,0,0);backface-visibility:hidden;pointer-events:none}
 body::after{content:"";position:fixed;top:0;left:0;width:100vw;height:100lvh;background:rgba(0,0,0,.10);z-index:-1;transform:translate3d(0,0,0);pointer-events:none}
 nav{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.94);border-bottom:2px solid #0057d9;padding:15px 5%;display:flex;justify-content:space-between;align-items:center}
 .logo{font-size:clamp(19px,3vw,26px);font-weight:bold;color:#fff}
+.logo::before{display:none!important;content:none!important}
 .logo span{color:#0057d9}.logo b{color:#6d28d9}
 .menu{display:flex;gap:16px;flex-wrap:wrap}
 .menu a{color:#fff;text-decoration:none;font-weight:bold;font-size:15px}
